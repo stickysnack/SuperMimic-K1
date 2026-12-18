@@ -59,10 +59,10 @@ K1 适配包括 22 关节顺序与执行器参数、基于 MJCF 的前向运动�
 | --- | --- |
 | K1 SuperMimic 训练与评估源码 | 已开源 |
 | 400k 评估记录和视频 | 已开源 |
-| 410k 策略权重 | [单独下载](https://github.com/stickysnack/SuperMimic-K1/releases) |
-| K1 重定向训练片段 | 未打包；可本地重新生成 |
+| 410k 最终策略权重 | [下载 .pt · 32.7 MB](https://github.com/stickysnack/SuperMimic-K1/releases/download/v0.1.0/SuperMimic-K1-410k.pt) |
+| K1 重定向动作库和重定向管线 | 未开源 |
 | 原始 BONES-SEED、机器人网格和实机部署服务 | 未重新分发 |
 
-权重体积较大，因此与源码分开发布。用户需要使用自己获授权的
-BONES-SEED 副本生成重定向轨迹。软件条款见 [MIT LICENSE](LICENSE)，
+[410k 权重](docs/experiment.md#final-policy)仅供推理和评估，不能直接续训。上方仿真视频和评估结果对应 **400k**，不代表 410k 的成绩。
+请使用获授权的数据自行准备兼容的动作库。软件条款见 [MIT LICENSE](LICENSE)，
 外部数据和机器人资产仍受其各自许可约束。

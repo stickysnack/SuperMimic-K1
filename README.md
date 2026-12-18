@@ -86,12 +86,12 @@ The original BONES-SEED files are not redistributed here.
 | --- | --- |
 | K1 SuperMimic training and evaluation source | Released |
 | 400k benchmark records and videos | Released |
-| 410k policy checkpoint | [Download](https://github.com/stickysnack/SuperMimic-K1/releases) |
-| K1-retargeted training clips | Not bundled; regenerate locally |
+| Final 410k policy | [Download .pt · 32.7 MB](https://github.com/stickysnack/SuperMimic-K1/releases/download/v0.1.0/SuperMimic-K1-410k.pt) |
+| K1-retargeted clips and retargeting pipeline | Not released |
 | Original BONES-SEED data, robot meshes and deployment service | Not redistributed |
 
-The checkpoint is released separately from the source because it is large.
-The retargeted clips are generated locally from a user's authorized copy of
-BONES-SEED and are not a replacement for the original dataset. See [MIT
+The [410k policy](docs/experiment.md#final-policy) is for inference and evaluation,
+not training resumption. The videos and benchmark above use **400k**, not 410k.
+Prepare your own compatible motion packs from authorized data. See [MIT
 license](LICENSE) for software terms; external assets and datasets remain
 subject to their own terms.
