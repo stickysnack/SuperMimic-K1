@@ -75,5 +75,23 @@ Adapted from Yuxi Liu's [SuperMimic-Reproduced](https://github.com/CuboiLeo/Supe
 an independent implementation of [SuperMimic](https://arxiv.org/abs/2610.28480).
 We use [mjlab](https://github.com/mujocolab/mjlab), MuJoCo Warp and K1 conventions
 from [booster_mjlab](https://github.com/IntelligentRoboticsLab/booster_mjlab).
-The evaluation uses retargeted BONES-SEED motions. See [MIT license](LICENSE)
-for software terms; external assets and datasets remain subject to their own terms.
+The evaluation uses K1 motions that **we retargeted ourselves** from the
+[BONES-SEED](https://huggingface.co/datasets/bones-studio/seed) motion source.
+Thanks to the BONES team for publishing the motion source and documentation.
+The original BONES-SEED files are not redistributed here.
+
+## What is released
+
+| Item | Status |
+| --- | --- |
+| K1 SuperMimic training and evaluation source | Released |
+| 400k benchmark records and videos | Released |
+| 410k policy checkpoint | [Download](https://github.com/stickysnack/SuperMimic-K1/releases) |
+| K1-retargeted training clips | Not bundled; regenerate locally |
+| Original BONES-SEED data, robot meshes and deployment service | Not redistributed |
+
+The checkpoint is released separately from the source because it is large.
+The retargeted clips are generated locally from a user's authorized copy of
+BONES-SEED and are not a replacement for the original dataset. See [MIT
+license](LICENSE) for software terms; external assets and datasets remain
+subject to their own terms.

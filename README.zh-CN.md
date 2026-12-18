@@ -46,4 +46,23 @@ K1 适配包括 22 关节顺序与执行器参数、基于 MJCF 的前向运动�
 
 本仓库提供仿真训练源码、评估代码和实验记录。训练需自行准备匹配的机器人模型和动作库，重跑评估还需权重。这里没有打包原始数据、模型网格、权重或实机控制程序。仿真完成率不代表实机成功率。
 
-代码基于 [CuboiLeo/SuperMimic-Reproduced](https://github.com/CuboiLeo/SuperMimic-Reproduced) 改编，保留[上游许可](LICENSE)。数据及机器人资产遵循各自的使用条款。
+## 来源与发布范围
+
+代码参考并改编自 [CuboiLeo/SuperMimic-Reproduced](https://github.com/CuboiLeo/SuperMimic-Reproduced)，
+并使用 [mjlab](https://github.com/mujocolab/mjlab)、
+[booster_mjlab](https://github.com/IntelligentRoboticsLab/booster_mjlab) 的 K1 约定。
+动作来源是 [BONES-SEED](https://huggingface.co/datasets/bones-studio/seed)；
+感谢 BONES 团队公开动作来源和说明。这里的 K1 轨迹是**我们自行重定向生成的**，
+没有把原始数据或完整重定向数据包重新分发。
+
+| 内容 | 状态 |
+| --- | --- |
+| K1 SuperMimic 训练与评估源码 | 已开源 |
+| 400k 评估记录和视频 | 已开源 |
+| 410k 策略权重 | [单独下载](https://github.com/stickysnack/SuperMimic-K1/releases) |
+| K1 重定向训练片段 | 未打包；可本地重新生成 |
+| 原始 BONES-SEED、机器人网格和实机部署服务 | 未重新分发 |
+
+权重体积较大，因此与源码分开发布。用户需要使用自己获授权的
+BONES-SEED 副本生成重定向轨迹。软件条款见 [MIT LICENSE](LICENSE)，
+外部数据和机器人资产仍受其各自许可约束。
