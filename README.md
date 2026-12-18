@@ -4,7 +4,7 @@
 
 <p align="center"><a href="README.zh-CN.md">中文</a> &nbsp; / &nbsp; <a href="media/k1-400k.mp4">Watch all five motions</a> &nbsp; / &nbsp; <a href="docs/experiment.md">Train &amp; evaluate</a> &nbsp; / &nbsp; <a href="results/k1-400k.json">Test records</a></p>
 
-Deployment code: [SuperMimic Deploy K1](https://github.com/stickysnack/supermimic_deploy_K1) *(private repository; access required)*.
+Deployment code: [SuperMimic Deploy K1](https://github.com/stickysnack/supermimic_deploy_K1).
 
 <p align="center"><a href="media/motion-studies.mp4"><img width="100%" src="media/hero.gif" alt="K1 dancing in simulation: disco, Orange Justice and jive"></a><br>
 <a href="media/motion-studies.mp4"><strong>▶ Motion Studies · 33 s · Watch with sound</strong></a> &nbsp; / &nbsp; <a href="media/k1-400k.mp4">Full side-by-side replay</a></p>
