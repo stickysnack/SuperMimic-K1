@@ -4,6 +4,8 @@
 
 <p align="center"><a href="README.md">English</a>　/　<a href="media/k1-400k.mp4">五段动作完整视频</a>　/　<a href="docs/experiment.md">训练与评估</a>　/　<a href="results/k1-400k.json">逐条测试记录</a></p>
 
+部署代码见 [SuperMimic Deploy K1](https://github.com/stickysnack/supermimic_deploy_K1)（Private 仓库，需要访问权限）。
+
 <p align="center"><a href="media/motion-studies.mp4"><img width="100%" src="media/hero.gif" alt="K1 舞蹈：复古迪斯科、Orange Justice 和牛仔舞"></a><br>
 <a href="media/motion-studies.mp4"><strong>▶ Motion Studies · 33 秒有声主片</strong></a>　/　<a href="media/k1-400k.mp4">完整双栏回放</a></p>
 
