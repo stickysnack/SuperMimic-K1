@@ -4,12 +4,18 @@
 
 <p align="center"><a href="README.md">English</a>　/　<a href="media/k1-400k.mp4">五段动作完整视频</a>　/　<a href="docs/experiment.md">训练与评估</a>　/　<a href="results/k1-400k.json">逐条测试记录</a></p>
 
-<p align="center"><a href="media/k1-400k.mp4"><img width="100%" src="media/preview.gif" alt="K1 跳跃与转身落地对照"></a><br>
-<sub>左：参考轨迹　/　右：400k 仿真策略　·　跳高 → 转身跳</sub></p>
+<p align="center"><a href="media/motion-studies.mp4"><img width="100%" src="media/hero.gif" alt="K1 舞蹈：复古迪斯科、Orange Justice 和牛仔舞"></a><br>
+<a href="media/motion-studies.mp4"><strong>▶ Motion Studies · 33 秒有声主片</strong></a>　/　<a href="media/k1-400k.mp4">完整双栏回放</a></p>
 
-左边是重定向到 K1 的参考轨迹，右边是同一套策略在仿真里控制的机器人。看完起跳，可以留意落地后的第一步：身体姿态接近，并不意味着脚落在了同一个位置。
+从复古迪斯科的举臂到 Orange Justice 的交替屈膝，三段舞蹈都由同一套策略完成。**00:15.76** 进入牛仔舞双栏对照，左边是重定向到 K1 的参考轨迹，右边是 400k 策略控制的仿真机器人。**00:25.04** 再用半速回看 Orange Justice。
 
-完整视频长 28.76 秒，依次展示跳高、转身跳、快速交叉步转身、曼波踢腿和街舞步法。五段都是精选案例；下面的统计覆盖整个测试集。
+| 主片时间 | 动作 | 扣除根部平移后的位置误差 | 世界坐标足部误差 |
+| --- | --- | ---: | ---: |
+| 00:04 | 复古迪斯科 | 0.77 cm | 2.10 cm |
+| 00:07.76 | Orange Justice | 2.14 cm | 5.02 cm |
+| 00:15.76 | 牛仔舞 | 2.67 cm | 6.06 cm |
+
+主片使用 [booster_mjlab](https://github.com/IntelligentRoboticsLab/booster_mjlab/tree/main/src/booster_mjlab/robots/booster_k1/xmls) 的分体躯干和材质，其余网格沿用训练模型。片头和片尾为半速回放。表中误差是完整测试片段的平均值，不是单步误差。[另外五段动作](media/k1-400k.mp4)提供更多双栏对照。
 
 ## 真机动作对照
 

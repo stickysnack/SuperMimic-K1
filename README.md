@@ -4,17 +4,24 @@
 
 <p align="center"><a href="README.zh-CN.md">中文</a> &nbsp; / &nbsp; <a href="media/k1-400k.mp4">Watch all five motions</a> &nbsp; / &nbsp; <a href="docs/experiment.md">Train &amp; evaluate</a> &nbsp; / &nbsp; <a href="results/k1-400k.json">Test records</a></p>
 
-<p align="center"><a href="media/k1-400k.mp4"><img width="100%" src="media/preview.gif" alt="High jump and jump turn: reference on the left, simulated K1 on the right"></a><br>
-<sub>REFERENCE &nbsp; / &nbsp; SIMULATED POLICY AT 400K &nbsp; · &nbsp; High jump → Jump turn</sub></p>
+<p align="center"><a href="media/motion-studies.mp4"><img width="100%" src="media/hero.gif" alt="K1 dancing in simulation: disco, Orange Justice and jive"></a><br>
+<a href="media/motion-studies.mp4"><strong>▶ Motion Studies · 33 s · Watch with sound</strong></a> &nbsp; / &nbsp; <a href="media/k1-400k.mp4">Full side-by-side replay</a></p>
 
-What happens after the feet leave the ground? Watch the landing, then the first
-step out of the turn. Both panels use the same 22-joint K1 model. The left
-follows the retargeted motion directly; the right is driven by one learned
-policy in simulation.
+Watch the raised arm in the disco opener, then the alternating knee bends
+in Orange Justice. At **00:15.76**, the jive sequence pairs the retargeted
+reference (left) with the 400k policy (right). At **00:25.04**, Orange
+Justice returns at half speed.
 
-The [full video](media/k1-400k.mp4) continues with a fast cross-step turn,
-mambo kicks and hip-hop footwork. These are selected examples, not a random
-sample. The reference is a robot trajectory, not raw human motion capture.
+| Film cue | Motion | Root-relative error | World-frame foot error |
+| --- | --- | ---: | ---: |
+| 00:04 | Retro disco | 0.77 cm | 2.10 cm |
+| 00:07.76 | Orange Justice | 2.14 cm | 5.02 cm |
+| 00:15.76 | Jive | 2.67 cm | 6.06 cm |
+
+These are selected simulation excerpts. The opening and closing shots run at
+half speed. The film uses the split torso and materials from [booster_mjlab](https://github.com/IntelligentRoboticsLab/booster_mjlab/tree/main/src/booster_mjlab/robots/booster_k1/xmls) with the training model's remaining meshes. The numbers
+are full-clip means from the [benchmark](results/k1-400k.json), not measurements
+of individual steps. The [additional five-motion comparison](media/k1-400k.mp4) shows a different selection.
 
 ## Motion on the physical K1
 
